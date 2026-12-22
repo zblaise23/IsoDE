@@ -1,0 +1,11 @@
+[package]
+name = "isode"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.4"
+
+# Keep the game itself debuggable, but don't make the engine crawl in dev builds.
+[profile.dev.package."*"]
+opt-level = 2
